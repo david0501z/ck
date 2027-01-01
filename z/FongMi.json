@@ -337,6 +337,7 @@
         "siteUrl": "https://www.hgeme.com/",
         "username": "",
         "password": "",
+        "cookie": "",
         "commonConfig": "./json/peizhi.json"
       }
     },
